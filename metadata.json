@@ -1,0 +1,10 @@
+{
+  "name": "Aprende español con Cristiano Ronaldo",
+  "description": "Plataforma interactiva para aprender español con entrevistas reales de Cristiano Ronaldo, subtítulos sincronizados con traducción al armenio, vocabulario, gramática, cuestionarios, práctica oral y minijuegos.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
